@@ -1,0 +1,124 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src data:"><link rel="icon" href="data:,"><title>第一章・星宿與 Kalamsa｜Yevera 星宿研究</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#172e38;font:16px/1.75 system-ui,"PingFang TC",sans-serif}header{background:#101f29;color:#f9f6eb;position:relative;overflow:hidden}header svg{pointer-events:none;position:absolute;right:3%;top:-154px;opacity:.8}header section{position:relative;padding:32px 0}section,main{width:min(94%,1230px);margin:auto}h1,h2,h3{line-height:1.35;margin:10px 0;font-family:Georgia,"Songti TC",serif}h1{font-size:clamp(25px,4vw,40px);font-weight:500}h2{font-size:28px}h3{font-size:21px}small,.meta{font-size:13px;color:#516972}header small{letter-spacing:3px;color:#edc378}header p{margin:0;color:#c9dedd;font-size:14px}main{display:grid;grid-template-columns:222px minmax(0,1fr);gap:32px;padding:26px 0}nav{position:sticky;top:12px;align-self:start}button,input,select{font:inherit;color:inherit;border:1px solid #c6d3d0;border-radius:7px;padding:6px 12px;background:white}button,select{cursor:pointer}button:hover,select:hover{border-color:#17766f;background:#e5f2ef;color:#183b3e}button:focus-visible,select:focus-visible{outline:3px solid #cc8322}button.on,.strong{background:#11685f;color:white;border-color:#11685f}nav button{display:block;width:100%;text-align:left;background:none;border-color:transparent;padding:9px;font-size:15px;margin:2px 0}nav span{font:13px Georgia;display:inline-block;width:34px}nav small{display:block;padding:9px;letter-spacing:1px}article{min-width:0}p{margin:9px 0}a{color:#096458}label{font-size:14px}input{width:78px}input:last-child{width:108px}.flex{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.split{justify-content:space-between}.box,details{background:#fffefa;border:1px solid #d9ded7;border-radius:12px;padding:18px;margin:14px 0}.box p{font-size:15px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:14px}.cols>.box{margin:0;min-width:0;border-top:4px solid var(--a)}.accent{color:var(--a);font-weight:700}.big{font-size:23px;font-family:Georgia,serif}.line{height:1px;background:#dde4df;margin:14px 0}.bar{display:flex;position:relative;margin:16px 0 4px;gap:0}.bar b{background:#e4ece9;border-right:1px solid white;text-align:center;font-size:13px;line-height:34px;white-space:nowrap;overflow:hidden}.bar b:nth-child(even){background:#d3e0de}.bar b.hit{color:white;background:var(--a)}.bar i{position:absolute;top:-7px;height:48px;width:2px;background:#112e39;box-shadow:0 0 0 1px #fffd}.bar i:before{content:'';position:absolute;top:-3px;left:-4px;border:5px solid transparent;border-top:7px solid #122e3b}.call{background:#e6efeb;border-left:3px solid #267f72;padding:10px 14px;margin:13px 0}.gold{background:#f9ebd1;border-color:#c38831}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}td,th{padding:7px;border-bottom:1px solid #dce5df;white-space:nowrap}th{background:#edf2ef}tr.pick,td.pick{background:#ffe6ae}summary{cursor:pointer;font-weight:650}#mobile{display:none}.result{font-weight:bold;color:#11685f}footer{margin:22px 0;font-size:13px;color:#4d656e}#exercise{margin-top:15px}#exercise button{margin:4px}#exercise p{min-height:23px}.navend{margin-top:18px}button:disabled{opacity:.45;cursor:default}
+@media(max-width:860px){main{display:block;padding:12px 0}nav{display:none}#mobile{display:block;width:100%;margin:0 0 16px}header svg{opacity:.2}header section{padding:20px 0}.box,details{padding:13px}button,select{padding:7px 9px;font-size:14px}.bar b{font-size:11px}h2{font-size:24px}.big{font-size:21px}}
+@media print{nav,button,#mobile,dialog{display:none}main{display:block}.box{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><svg width="480" height="480" viewBox="-240 -240 480 480" id="sky" aria-hidden="true"></svg><section><small><a href="../" style="color:inherit">← Yevera 研究專區</a>　 /　 KHULLAR　 01</small><h1>星宿與 Kalamsa 理論的發展</h1><p>S. P. Khullar　 ·　第一章　 /　原印頁 1–11</p></section></header>
+<main><nav id="nav"></nav><article><select id="mobile" aria-label="選擇小節"></select><div class="flex split"><strong id="slots"></strong><button id="clear">清除並還原示例</button></div>
+<details id="imports"><summary>匯入本機 JSON　·　僅在瀏覽器計算</summary>
+<p>可分別替換 A、B。只取 points 內 21 個點的 degree（恆星黃經，0 ≤ 度數 &lt; 360），不讀取姓名作顯示、不保留檔名或出生資料。系統會依黃經重算主星。請使用相同設定的 KH-1.0 盤，或使用下列範本。</p>
+<div class="flex"><button id="loadA">匯入 A</button><button id="loadB">匯入 B</button><button id="example">下載虛構範本</button><input hidden id="file" type="file" accept=".json,application/json"></div>
+<p id="info" role="status" aria-live="polite"></p>
+<small>限 1 MB 內 JSON。資料只在本頁記憶體內使用，不寫入網址或瀏覽器儲存空間。若要離開共用裝置，請先清除並關閉頁面。</small></details><div id="lesson"></div>
+<div class="box"><div class="flex split"><div id="modes" class="flex"></div><select id="point" aria-label="選擇星體或宮頭"></select></div><div id="sample" class="flex" style="margin-top:10px"></div><div id="custom" hidden><div class="line"></div><form id="form" autocomplete="off" class="flex"><select id="sign" aria-label="星座"></select><label>度 <input id="deg" type="number" min="0" max="29" required value="0"></label><label>分 <input id="min" type="number" min="0" max="59" required value="0"></label><label>秒 <input id="sec" type="number" min="0" max="59.999999" step="any" required value="0"></label><button class="strong">計算</button></form><div class="flex"><button onclick="shift(-1)">−1″</button><button onclick="shift(1)">＋1″</button><button onclick="setMode('雙盤')">回到兩盤</button></div></div></div>
+<div id="live"></div><div id="extra"></div><details><summary>全盤索引 · 九曜與十二宮</summary><p>按點位回到本節。每欄依序列出星宿、足、九分星座與 Sub 主。</p><div id="index"></div></details><div id="exercise" class="box"></div><div class="flex split navend"><button id="prev">← 上一節</button><button id="next" class="strong"></button></div>
+<details><summary>資料來源、算法與使用界線</summary><p>原典為 S. P. Khullar, Kalamsa &amp; Cuspal Interlinks Theory, Simplified and Enlarged。繁中內容是按主題編排的導讀，節號由研究計畫編訂。書頁按原印頁＋6 對應 PDF。選節時會帶入建議點位。書例按鈕採代表性中點，並非作者提供的出生度數。本頁僅提供導讀及頁碼，不提供原頁影像。</p><p>KH-1.0 相容盤採 Khullar 歲差、地心緯度、Placidus、真交點及不計章動的行星黃經（後者依書例推定）。九分位置由 KH 黃經推導，與其他歲差的 D9 分開處理。使用三百萬分之一角秒為計算刻度，區間左含右不含，顯示值四捨五入。邊界以未格式化數值判定。</p><p id="qc"></p></details>
+<footer>Yevera · CH01 公開版 1.0　｜　資料留在本頁。兩盤並列用於比較算法，第一章不判斷婚配。占星解讀屬原書觀點。</footer>
+</article></main>
+
+<script>
+const data={A:{},B:{}},$=id=>document.getElementById(id);
+const signs='白羊 金牛 雙子 巨蟹 獅子 處女 天秤 天蠍 射手 摩羯 水瓶 雙魚'.split(' '),sl='Ma Ve Me Mo Su Me Ve Ma Ju Sa Sa Ju'.split(' '),stars='Ashwini Bharani Krittika Rohini Mrigashira Ardra Punarvasu Pushya Ashlesha Magha PurvaPhalguni UttaraPhalguni Hasta Chitra Swati Vishakha Anuradha Jyeshtha Mula PurvaAshadha UttaraAshadha Shravana Dhanishtha Shatabhisha PurvaBhadrapada UttaraBhadrapada Revati'.split(' '),order='Ke Ve Su Mo Ma Ra Ju Sa Me'.split(' '),yr=[7,20,6,10,7,18,16,19,17],zh=Object.fromEntries(order.map((a,i)=>[a,'計都 金星 太陽 月亮 火星 羅喉 木星 土星 水星'.split(' ')[i]])),keys='Su Mo Ma Me Ju Ve Sa Ra Ke H1 H2 H3 H4 H5 H6 H7 H8 H9 H10 H11 H12'.split(' '),name=k=>zh[k]||'第 '+k.slice(1)+' 宮'+(k=='H1'?'・上升':'');
+const T=3000000,S=48000*T,P=S/4,R=108000*T,Z=12*R,nd=x=>Math.round(x*3600*T)%Z,idx=(n,d)=>Math.floor(n/d),num=n=>String(n).padStart(2,'0');
+function dms(x){let a=Math.round(x*100/T);return idx(a,360000)+'°'+num(idx(a,6000)%60)+'′'+(a%6000/100).toFixed(2).padStart(5,'0')+'″'}
+function pos(x){let z=Math.round(x/30000)*30000%Z;return signs[idx(z,R)]+' '+dms(z%R)}
+function split(start,w,l){let a=start;return yr.map((_,i)=>{let j=(l+i)%9,b=a+w/120*yr[j],o={a,b,j};a=b;return o})}
+function read(x){let k=idx(x,S),s=idx(x,R),p=idx(x,P)%4,d=idx(x,P)%12,subs=split(k*S,S,k%9),find=a=>a.a<=x&&x<a.b,u=subs.find(find),ss=split(u.a,u.b-u.a,u.j),v=ss.find(find);return {x,k,s,p,d,subs,u,ss,v,L:[sl[s],order[k%9],order[u.j],order[v.j]]}}
+let lesson=0,mode='雙盤',key='Mo',custom=R,done=new Set();
+const lessons=[
+['星座能分多細？',[1,2],'Khullar 先提出同一時段出生者的問題。上升星座維持不變時，按星座推定的宮主、行星強弱、相位及瑜伽可能很相近，從而使大運解讀也趨同。他因此把焦點移向宮頭及行星在星座內的精確位置。','用左側選單（手機用上方選單）換節。先比較兩組上升宮，再選自訂，移動 1 角秒看看位置的變化。','H1','兩個點在同一星座時，哪個量一定相同？',['星座主','星宿主','Sub 主'],0,'星座主由星座決定；一個星座跨過多個星宿及細分區段。'],
+['二十七星宿',[1,2],'黃道自白羊 0° 起等分為 27 宿，每宿 13°20′。主星按 Vimshottari 次序循環三次。作者優先觀察宮頭升起的星宿，也用行星所在星宿修飾行星表現。以 Bharani 為例，白羊的火星和宿主金星共同參與。','先看月亮的宿內位置，再按「Bharani」核對書例。','Mo','一宿共有多少角分？',['720′','800′','1,080′'],1,'13 × 60 ＋ 20 ＝ 800。'],
+['四足與九分對照',[2,3,4,5],'每宿再等分為四足（Pada、Charan 或 Quarter），每足 3°20′。從白羊起依序配十二星座，循環九輪。每一足都有自己的九分星座與主星。','點下方對照表任一足，移到該足中點。試看 Krittika 第 2 足。','H1','Krittika 第二足對應哪個九分星座？',['射手','摩羯','水瓶'],1,'全黃道第 10 足對應摩羯，由土星掌管。'],
+['九分盤與實際宮頭',[5,6],'原書以金牛座 Krittika 第二足為例，九分上升在摩羯。常見排法從這裡依序安放後十一宮。第 5 頁的文字提到除以九，本頁按第 3–4 頁表格，每 3°20′ 推進一個九分星座。作者提醒，這會丟掉每一宮頭實際升起的足位。','對照順排宮位和各宮實際黃經所落九分。表格只用目前 A、B 點位。','H7','要回答第七宮頭實際落在哪一足，應讀什麼？',['第七宮頭黃經','從九分上升數七宮'],0,'順排只依賴上升；逐宮定位需要每一宮的黃經。'],
+['九分的判讀角色',[6,7],'作者以《Yavana Jataka》金星落土星九分為例，結合金星的自然第二、七宮與土星的第十、十一宮說明古典推論方法。又引 Dhruva Nadi 的十二名稱及 Hora-Sara 的宮主交換條件，強調宮頭與行星各自的足位。','選金星檢查是否落入土星九分；再切換上升與月亮，區分作者用來討論外形和心性的兩個入口。','Ve','哪兩個九分星座由土星掌管？',['金牛與天秤','摩羯與水瓶','雙子與處女'],1,'這裡是自然黃道的星座主，不能據此直接推定個案命運。'],
+['為何再分 Kalamsa',[7,8],'作者估計，約 13 分鐘內出生的人可能有相同上升足位。這是近似例子，實際升度速度隨地點與時刻不同。他改以大運比例在每宿劃出九段，稱 Kalamsa 或 Sub，段主稱 Sub Lord。','看同一個點落在哪一足與哪個 Sub。兩套分區從宿首各自展開。','H5','一宿的九個 Sub 是等寬嗎？',['等寬','依行星大運年數分配'],1,'最短太陽 40′，最長金星 2°13′20″。'],
+['九曜比例計算',[8,9],'大運年數合計 120。每宿第一段從該宿主開始，再沿固定次序循環。金星宿由金星開頭、計都收尾。每段角秒數為 48,000 × 年數 ÷ 120。附錄一列出星座分組下的細分。','切換兩組的月亮，沿累積起訖找出包含標記的區段。點任一列的主星可試算該段中點。','Mo','木星分得 16 年，對應多長？',['1°46′40″','2°06′40″','1°53′20″'],0,'48,000 × 16 ÷ 120 ＝ 6,400 角秒。'],
+['細分的兩種用法',[10],'作者區分 Meena（R. Gopalkrishna）強調行星、宿、星座與三種性質的做法，以及 K. S. Krishnamoorthy 以 Sub 修飾行星行為及宮義的做法。兩者關注的條件不同。','先選月亮，再選第七宮。比較行星所在的 Sub 與宮頭升起的 Sub。SSL 可在下方延伸區查看。','H7','第一章到哪一層給出完整比例表？',['星座','Sub','Sub-Sub'],1,'Sub-Sub 的進一步計算留到第 4 章。'],
+['108、243 與 249',[10,11],'九分是每個星座的九等分，共 108 足。Sub 是每宿九個不等段，共 243 段。遇星座邊界時，有六段各分作兩筆，依星座列示共 249 筆。分開記錄後，兩邊星座主不同，Sub 主維持不變。','先對照兩人月亮所在的區段編號，再用六條跨界示例比較前後 1 角秒。','Mo','為什麼會多出六筆？',['增加了六個星宿','六個 Sub 各跨一個星座界線'],1,'三個羅喉段、三個月亮段分別跨界，合計 243 ＋ 6 ＝ 249。']
+];
+let all=stars.flatMap((_,k)=>split(k*S,S,k%9)),cross=all.filter(u=>idx(u.a,R)!=idx(u.b-1,R)),parts=all.flatMap(u=>{let t=(idx(u.a,R)+1)*R;return t<u.b?[u.a,t]:[u.a]});
+function btn(label,js,on=false){return '<button class="'+(on?'on':'')+'" onclick="'+js+'">'+label+'</button>'}
+function tbl(r){return '<div class="scroll"><table>'+r.map((row,i)=>'<tr>'+row.map(c=>i?'<td>'+c+'</td>':'<th>'+c+'</th>').join('')+'</tr>').join('')+'</table></div>'}
+function bar(arr,x){return '<div class="bar">'+arr.map(o=>'<b class="'+(x>=o.a&&x<o.b?'hit':'')+'" style="flex:'+((o.b-o.a)/T)+'" title="'+(o.title||o.label)+'">'+o.label+'</b>').join('')+'<i style="left:'+100*(x-arr[0].a)/(arr.at(-1).b-arr[0].a)+'%"></i></div>'}
+function ticks(k){return [0,1,2,3].map(i=>({a:k*S+i*P,b:k*S+(i+1)*P,label:(i+1)+' '+signs[(k*4+i)%12]}))}
+
+
+function cases(){return mode=='雙盤'?['A','B']:[mode]}
+function row(y){return read(y=='自訂'?custom:nd(data[y][key][0]))}
+
+function textFor(y,r){
+let {s,k,p,d,L,x,u}=r,l=L.map(a=>zh[a]),t=signs[d],a=zh[sl[d]],b=zh[order[u.j]],j=idx(x,P)+1;
+return [
+'黃經 '+(x/T/3600).toFixed(7)+'°，落在第 '+(s+1)+' 個星座，星座主為'+l[0]+'。',
+'⌊'+(x/T).toFixed(2)+' ÷ 48,000⌋ ＋ 1 ＝ 第 '+(k+1)+' 宿。由'+l[0]+'掌管星座、'+l[1]+'掌管星宿。',
+'宿內已走 '+dms(x%S)+'，除以 3°20′ 取整再加 1，為第 '+(p+1)+' 足。全黃道第 '+j+' 足 → '+t+'，足主'+a+'。',
+'該點投影至九分的星座為'+t+'。'+(y=='自訂'?'':key.startsWith('H')?'若由九分上升順排，該宮為'+signs[(read(nd(data[y].H1[0])).d+Number(key.slice(1))-1)%12]+'。':'此為行星足位，另見下方十二宮的差異。'),
+(y=='自訂'?'自訂位置':name(key))+'落在'+t+'九分，足主'+a+'。'+(key=='Ve'&&y!='自訂'?(sl[d]=='Sa'?'符合':'不符合')+'書例「金星在土星九分」的位置條件。':'自然黃道對應第 '+(d+1)+' 宮，與本命實際宮位有別。'),
+'第 '+(p+1)+' 足等寬 3°20′；'+b+' Sub 長 '+dms(u.b-u.a)+'。此足與 '+r.subs.filter(o=>o.a<idx(x,P)*P+P&&o.b>idx(x,P)*P).length+' 個 Sub 有重疊。',
+'本宿由'+l[1]+'起算。'+b+'為第 '+(r.subs.indexOf(u)+1)+' 段，48,000″ × '+yr[u.j]+' ÷ 120 ＝ '+(u.b-u.a)/T+'″。',
+(y=='自訂'?'此點':key.startsWith('H')?'宮頭升起在':'行星位於')+' '+stars[k]+' 的'+b+' Sub。依後一種路徑，下一步要研究'+b+'如何限定'+(key.startsWith('H')?'宮義':'行星表現')+'，本章未提供完整事件判準。',
+'九分第 '+j+'／108 足。按全黃道連續計數是第 '+(k*9+r.subs.indexOf(u)+1)+'／243 段；按星座切開後第 '+parts.filter(v=>v<=x).length+'／249 筆。'+(idx(u.a,R)!=idx(u.b-1,R)?'這個 Sub 跨星座。':'這個 Sub 未跨星座。')
+][lesson]}
+function card(y){
+let r=row(y),{x,k,p,d,u,L,v}=r,l=L.map(a=>zh[a]),cl=y=='A'?'#11685f':y=='B'?'#9d4d23':'#475da2';
+return '<section class="box" style="width:auto;--a:'+cl+'"><div class="flex split"><b class="accent">'+label(y)+'　'+(y=='自訂'?'黃經試算':name(key))+'</b><small>'+stars[k]+' · 第 '+(p+1)+' 足</small></div><div class="big">'+pos(x)+'</div><small>星座主 '+l[0]+'　／　星宿主 '+l[1]+'　／　Sub 主 '+l[2]+'</small><p class="call">'+textFor(y,r)+'</p><div class="flex split"><b>四足</b><small>九分 '+signs[d]+' · '+zh[sl[d]]+'</small></div>'+bar(ticks(k),x)+'<div class="flex split"><small>宿首 '+pos(k*S)+'</small><small>宿末 '+pos((k+1)*S)+'</small></div><div class="line"></div><b>九個 Sub</b>　<small>同一宿內，黑線標出所選位置</small>'+bar(r.subs.map(o=>({...o,label:zh[order[o.j]].slice(0,1),title:zh[order[o.j]]+' '+dms(o.b-o.a)})),x)+'<p class="accent">'+l[2]+'　'+pos(u.a)+' → '+pos(u.b)+'</p><small>宿內偏移 '+dms(x%S)+' · 距 Sub 終點 '+dms(u.b-x)+'</small><details '+(lesson==6?'open':'')+'><summary>展開九段起訖及年數</summary>'+tbl([['段主','年','長度','起（宿內）','迄（宿內）'],...r.subs.map(o=>[btn(zh[order[o.j]],'go('+((o.a+o.b)/2)+')',o==u),yr[o.j],dms(o.b-o.a),dms(o.a-k*S),dms(o.b-k*S)])])+'</details><details><summary>第 4 章延伸 · SSL '+l[3]+'</summary><p>從'+l[2]+'開始，將當前 Sub 依九曜比例再分。'+dms(u.b-u.a)+' × '+yr[v.j]+' / 120 = '+dms(v.b-v.a)+'</p>'+bar(r.ss.map(o=>({...o,label:zh[order[o.j]].slice(0,1)})),x)+'<p>'+pos(v.a)+' → '+pos(v.b)+'</p><small>距最近 SSL 邊界 '+(Math.min(x-v.a,v.b-x)/T).toFixed(3)+' 角秒。依當前黃經推算。</small></details></section>'}
+function more(){
+let r=cases().map(row),o='';
+if(mode=='雙盤'){let [a,b]=r;o='<div class="call gold"><b>兩盤對讀</b>　'+['星座','星宿','足序','九分星座','Sub 主'].map((n,i)=>n+([a.s==b.s,a.k==b.k,a.p==b.p,a.d==b.d,a.u.j==b.u.j][i]?'相同':'不同')).join('、')+'。足序僅比較各宿內的序號。</div>'}
+if(lesson==2)o+='<details open><summary>27 宿 × 4 足　選一足看中點</summary>'+tbl([['星宿','足一','足二','足三','足四'],...stars.map((s,k)=>[s,...ticks(k).map((v,i)=>btn(v.label.slice(2)+' · '+zh[sl[(4*k+i)%12]],'go('+(v.a+P/2)+')',r.some(a=>a.k==k&&a.p==i)))])])+'</details>';
+if(lesson==3||lesson==4){let ys=mode=='自訂'?['A','B']:cases(),labels='Lagnamsa Dhanamsa Vikramsa Sukhamsa Putramsa Shashtamsa Bharyamsa Nidhanamsa Bhagyamsa Karmamsa Labhamsa Vyanamsa'.split(' ');
+o+='<details open><summary>十二宮逐宮對照 · 點位</summary><p>左為從九分上升順排，右為各宮頭的實際九分。≠ 表示不同。名稱依印頁 7 整理。</p>'+tbl([['宮頭','名稱',...ys.map(y=>y+' 順排 / 實際')],...keys.slice(9).map((k,i)=>[btn(k,"choose('"+k+"')",key==k),labels[i],...ys.map(y=>{let a=(read(nd(data[y].H1[0])).d+i)%12,b=read(nd(data[y][k][0])).d;return signs[a]+(a==b?' ＝ ':' ≠ ')+signs[b]})])])+'</details>'}
+if(lesson==8)o+='<details open><summary>六個跨界 Sub · 一次只移動 1″</summary><p>「界上」已進入下一星座。按鈕會把該位置帶回上方試算。</p>'+tbl([['跨界','Sub 主','界前 1″','界上'],...cross.map(u=>{let x=(idx(u.a,R)+1)*R;return [signs[x/R-1]+' → '+signs[x/R],zh[order[u.j]],btn(pos(x-T),'go('+(x-T)+')'),btn(pos(x),'go('+x+')')]})])+'</details>'
+return o}
+const loaded=new Set(),label=y=>y=='自訂'?y:(loaded.has(y)?'本機 ':'示例 ')+y;
+const sample={A:[11,39,78,17,125,285,210,95,275,14,45,76,108,137,165,194,225,256,288,317,345],B:[99,238,54,108,277,321,62,144,324,93,128,155,182,211,242,273,308,335,2,31,62]};
+function demo(y){return Object.fromEntries(keys.map((k,i)=>[k,[sample[y][i]+.25]]))}
+let target='A',generation=0;
+function reset(){
+ generation++; loaded.clear();data.A=demo('A');data.B=demo('B');custom=R;mode='雙盤';$('form').reset();$('file').value='';$('info').textContent='已使用虛構教學點位，並非真實出生盤。';indexTable();render()
+}
+$('clear').onclick=reset;
+window.addEventListener('pagehide',reset);
+for(let y of ['A','B'])$('load'+y).onclick=()=>{target=y;$('file').click()};
+$('example').onclick=()=>{
+ const points=Object.fromEntries(keys.map((k,i)=>[k,{degree:sample.A[i]+.25}]));
+ const a=document.createElement('a');a.download='yevera-example.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({profile:'KH-1.0',points},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+$('file').onchange=async e=>{
+ const file=e.target.files[0],slot=target,id=++generation;e.target.value='';if(!file)return;
+ try{
+ if(file.size>1048576)throw Error();
+ const source=JSON.parse((await file.text()).replace(/^\uFEFF/,''));
+ if(id!=generation)return;
+ if(source.profile!==undefined&&source.profile!=='KH-1.0')throw Error();
+ const next={};
+ for(const k of keys){const v=source.points?.[k]?.degree;if(!Number.isFinite(v)||v<0||v>=360)throw Error();next[k]=[v]}
+ data[slot]=next;loaded.add(slot);mode=loaded.size==2?'雙盤':slot;custom=R;$('form').reset();indexTable();render();
+ $('info').textContent=slot+' 已載入 21 個點位。可切換雙盤或繼續載入另一份。'
+ }catch{if(id==generation)$('info').textContent='未匯入，原資料保留。請檢查大小、KH-1.0 格式與 21 個黃經值。'}
+};
+function render(){
+ $('slots').textContent=label('A')+'　／　'+label('B');
+let s=lessons[lesson];$('mobile').value=lesson;$('nav').innerHTML='<small>研讀單元　'+done.size+' / 9 已答對</small>'+lessons.map((a,i)=>btn('<span>'+(done.has(i)?'✓':num(i+1))+'</span>'+a[0],'start('+i+')',lesson==i)).join('')+'<small>KH–1.0　｜　離線版</small>';
+$('lesson').innerHTML='<small>第一章　 /　 1.'+(lesson+1)+'　 ·　 原典導讀</small><h2>'+s[0]+'</h2><div class="flex"><small>原書頁碼</small>'+s[1].map(p=>'<small>印 '+p+' · PDF '+(p+6)+'</small>').join('')+'</div><p>'+s[2]+'</p><div class="meta">試一試　'+s[3]+'</div>';
+$('modes').innerHTML=['A','B','雙盤','自訂'].map(a=>btn(a,"setMode('"+a+"')",a==mode)).join('');$('point').value=key;$('point').disabled=mode=='自訂';$('custom').hidden=mode!='自訂';
+$('sample').innerHTML=['H1','Mo','Ve','H5','H7'].map(k=>btn(k=='H1'?'上升':name(k),"choose('"+k+"')",key==k&&mode!='自訂')).join('')+btn('書例 · Bharani','go(S+P/2)')+btn('書例 · Krittika ②','go(R+P/2)');
+$('live').innerHTML='<div class="cols">'+cases().map(card).join('')+'</div>';$('extra').innerHTML=more();
+$('exercise').innerHTML='<small>本節自測</small><h3>'+s[5]+'</h3>'+s[6].map((x,i)=>btn(x,'answer('+i+')')).join('')+'<p id="res" aria-live="polite" class="result">'+(done.has(lesson)?'已答對。'+s[8]:'')+'</p>';
+$('prev').disabled=!lesson;$('next').textContent=lesson==8?'回到第一節 ↺':'下一節 →'}
+function answer(i){let s=lessons[lesson];if(i==s[7]){done.add(lesson);$('nav').innerHTML=$('nav').innerHTML.replace(/\d+ \/ 9/,done.size+' / 9');$('nav').querySelector('.on span').textContent='✓'}$('res').textContent=(i==s[7]?'正確。':'再想想。')+s[8]}
+function start(i){lesson=i;key=lessons[i][4];if(mode=='自訂')mode='雙盤';render();window.scrollTo(0,0)}
+function choose(k){key=k;if(mode=='自訂')mode='雙盤';render();$('modes').scrollIntoView({block:'nearest'})}
+function go(x,scroll=true){custom=(x+Z)%Z;mode='自訂';let t=custom%R;$('sign').value=idx(custom,R);$('deg').value=idx(t,3600*T);$('min').value=idx(t,60*T)%60;$('sec').value=+(t/T%60).toFixed(6);render();if(scroll)$('modes').scrollIntoView({block:'start'})}
+function shift(d){go(custom+d*T,false)}
+function setMode(a){if(a=='自訂')return go(row(cases()[0]).x,false);mode=a;render()}
+$('form').onsubmit=e=>{e.preventDefault();go(+$('sign').value*R+Math.round((+$('deg').value*3600 + +$('min').value*60 + +$('sec').value)*T),false)};
+$('mobile').innerHTML=lessons.map((r,i)=>'<option value="'+i+'">1.'+(i+1)+'　'+r[0]+'</option>').join('');$('mobile').onchange=e=>start(+e.target.value);
+$('point').innerHTML=keys.map(k=>'<option value="'+k+'">'+name(k)+'</option>').join('');$('point').onchange=e=>choose(e.target.value);$('sign').innerHTML=signs.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('');
+$('prev').onclick=()=>start(lesson-1);$('next').onclick=()=>start((lesson+1)%9);
+function indexTable(){$('index').innerHTML=tbl([['選擇點位','A','B'],...keys.map(k=>[btn(name(k),"choose('"+k+"')"),...['A','B'].map(y=>{let q=read(nd(data[y][k][0]));return stars[q.k]+' '+(q.p+1)+' · '+signs[q.d]+' · '+zh[q.L[2]]})])]);}
+
+$('qc').textContent='全黃道 '+all.length+' 段，跨界 '+cross.length+' 段，依星座共 '+parts.length+' 筆。練習進度只保留於當前頁面。';
+$('sky').innerHTML=[90,128,165,184,214].map(r=>'<circle r="'+r+'" fill="none" stroke="#88b1ab" stroke-width=".6"/>').join('')+Array.from({length:108},(_,i)=>'<g transform="rotate('+i*360/108+')"><path d="M0 '+(i%9?i%4?184:165:90)+'V214" stroke="#9aada6" stroke-width=".7"/>'+(i%4?'':'<circle cy="175" r="2.5" fill="#eac17c"/>')+'</g>').join('')+'<path fill="#f8d696" d="M-78 0Q-4 -4 0 -78Q4 -4 78 0Q4 4 0 78Q-4 4 -78 0"/>';reset();start(0)
+</script></body></html>
